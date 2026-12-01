@@ -1,7 +1,7 @@
 # orjson
 
 Portfolio study: [Stable synthetic manifest export](studies/orjson-stable-export/README.md).
-It uses orjson to validate and serialize a bounded Python dictionary with sorted keys.
+It validates a bounded Python dictionary and serializes it with sorted keys using orjson.
 
 orjson is a fast, correct JSON library for Python. It
 [benchmarks](https://github.com/ijl/orjson?tab=readme-ov-file#performance) as the fastest Python
